@@ -1,0 +1,51 @@
+customer_id,customer_name,city,segment
+1,Ravi Rao,HYDERABAD,Consumer
+2,Divya Kumar,PUNE,Consumer
+3,  arjun iyer ,PUNE,Home Office
+4,Divya Verma,Chennai,Consumer
+5,Sneha Verma,Hyderabad,Corporate
+6,  ravi kumar ,Mumbai,Home Office
+7,Priya Rao,Mumbai,Corporate
+8,Ravi Iyer,Hyderabad,Corporate
+9,  rohan nair ,Bengaluru,Corporate
+10,Ravi Nair,Bengaluru,Corporate
+11,Sneha Sharma,Hyderabad,Home Office
+12,Ravi Desai,Chennai,Corporate
+13,Meera Menon,Pune,Consumer
+14,Arjun Rao,HYDERABAD,Home Office
+15,Vikram Nair,Mumbai,Corporate
+16,Sneha Menon,Chennai,Corporate
+17,Rohan Verma,Pune,Consumer
+18,Divya Patel,Bengaluru,Consumer
+19,  sneha verma ,Pune,Corporate
+20,Divya Menon,PUNE,Home Office
+21,Ravi Iyer,Hyderabad,Corporate
+22,  meera reddy ,Mumbai,Home Office
+23,Priya Iyer,CHENNAI,Home Office
+24,  priya iyer ,Pune,Consumer
+25,Divya Iyer,Bengaluru,Consumer
+26,  vikram menon ,Chennai,Consumer
+27,Ravi Patel,Bengaluru,Consumer
+28,  sneha patel ,Pune,Home Office
+29,Meera Nair,Pune,Home Office
+30,Priya Verma,Hyderabad,Consumer
+31,Arjun Nair,Bengaluru,Consumer
+32,  rohan nair ,Bengaluru,Consumer
+33,  ravi rao ,Hyderabad,Home Office
+34,  karthik nair ,Pune,Home Office
+35,Rohan Patel,Chennai,Consumer
+36,Ravi Kumar,Mumbai,Home Office
+37,Anita Kumar,Bengaluru,Consumer
+38,Arjun Nair,CHENNAI,Consumer
+39,Priya Patel,CHENNAI,Home Office
+40,Ravi Rao,Pune,Consumer
+41,Sneha Verma,Mumbai,Consumer
+42,Sneha Verma,Bengaluru,Corporate
+43,Priya Verma,Pune,Consumer
+44,Priya Nair,Bengaluru,Home Office
+45,Vikram Rao,Bengaluru,Home Office
+46,  sneha rao ,PUNE,Home Office
+47,  ravi nair ,Mumbai,Consumer
+48,Rohan Desai,Bengaluru,Home Office
+49,Rohan Iyer,Hyderabad,Home Office
+50,Vikram Nair,Hyderabad,Corporate
